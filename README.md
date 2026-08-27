@@ -13,3 +13,4 @@ perception
 - [uav-flight-mode-classifier](https://github.com/pelinsukhrmn/uav-flight-mode-classifier) — UAV fault precursor detection, LSTM + C++ inference port
 - [persam-exemplar-segmentation](https://github.com/pelinsukhrmn/persam-exemplar-segmentation) — exemplar-based segmentation
 - [rag-qdrant-langchain](https://github.com/pelinsukhrmn/rag-qdrant-langchain) — RAG pipeline, Qdrant + LangChain
+- [uartty](https://github.com/pelinsukhrmn/uartty) - VHDL, UART Protocol w TeraTerm
