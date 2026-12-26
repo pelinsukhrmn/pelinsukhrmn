@@ -10,7 +10,7 @@ perception
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-- [uav-flight-mode-classifier](https://github.com/pelinsukhrmn/uav-flight-mode-classifier) — UAV fault precursor detection, LSTM + C++ inference port
+- [UAV-Fault-Precursor-Detector](https://github.com/pelinsukhrmn/UAV-Fault-Precursor-Detector) — UAV fault precursor detection, LSTM + C++ inference port
 - [persam-exemplar-segmentation](https://github.com/pelinsukhrmn/persam-exemplar-segmentation) — exemplar-based segmentation
-- [rag-qdrant-langchain](https://github.com/pelinsukhrmn/rag-qdrant-langchain) — RAG pipeline, Qdrant + LangChain
+- [paper-rag](https://github.com/pelinsukhrmn/paper-rag) — question answering over computer vision papers with page sources, Qdrant + reranking
 - [uartty](https://github.com/pelinsukhrmn/uartty) - VHDL, UART Protocol w TeraTerm
